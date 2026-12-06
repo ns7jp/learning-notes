@@ -227,7 +227,7 @@ Pythonのtkinterで作ったデスクトップ付箋アプリです。複数の�
 
 **対応：**起動時にDBファイルの有無を確認し、無ければスキーマを自動生成する処理を追加。環境ごとの手動セットアップが不要となった。
 
-関連リンク：[コード](https://github.com/ns7jp/works/blob/pulse/index.php) ／ [保存済み画面](https://ns7jp.github.io/image/pulse.png)
+関連リンク：[コード](https://github.com/ns7jp/works/blob/pulse/index.php) ／ [保存済み画面](https://ns7jp.github.io/learning-notes/image/pulse.png)
 
 <a id="work-post"></a>
 
@@ -246,7 +246,7 @@ PHPとMySQLを使った掲示板アプリです。ユーザー登録・ログイ
 
 **対応：**db.php は .gitignore（公開しないファイルを指定する設定）に書いて、公開の対象から外しました。かわりに、値を仮の文字に置き換えた db.example.php を用意しました。READMEに準備の手順を書き、他の人が自分のパソコンで安全に動かせるようにしました。
 
-関連リンク：[コード](https://github.com/ns7jp/works/blob/post/index.php) ／ [保存済み画面](https://ns7jp.github.io/image/post.png)
+関連リンク：[コード](https://github.com/ns7jp/works/blob/post/index.php) ／ [保存済み画面](https://ns7jp.github.io/learning-notes/image/post.png)
 
 <a id="work-magic"></a>
 
@@ -265,4 +265,4 @@ PHPとMySQLを使った掲示板アプリです。ユーザー登録・ログイ
 
 **対応：**`resize` イベントを監視し、PC幅に戻った時点でメニュー状態をリセットする処理を追加。複数ブレイクポイントで動作確認を実施。
 
-関連リンク：[コード](https://github.com/ns7jp/works/blob/magic/index.html) ／ [保存済み画面](https://ns7jp.github.io/image/magic.png)
+関連リンク：[コード](https://github.com/ns7jp/works/blob/magic/index.html) ／ [保存済み画面](https://ns7jp.github.io/learning-notes/image/magic.png)
