@@ -35,7 +35,7 @@
 | [`support-docs/`](support-docs/) | 障害対応・運用の手順書と事例 |
 | [`infra-evidence/`](infra-evidence/) | 検査結果のサンプルと、実測記録の置き場 |
 
-分割前のサイト全体の構成と技術の説明は[サイトの詳細資料](docs/site-reference.md)、コードの読み方は[CODE_WALKTHROUGH.md](CODE_WALKTHROUGH.md)にあります。
+ページ・フォルダの役割、実施状況、技術とCIの説明は[構成の詳細資料](docs/site-reference.md)、コードの読み方は[CODE_WALKTHROUGH.md](CODE_WALKTHROUGH.md)にあります。
 
 コードと手順は学習用です。本番環境での運用実績はありません。文書・コードの作成にはClaude Code / Codexを利用しています。
 
