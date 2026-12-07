@@ -12,7 +12,7 @@
     <!-- 文字コードと表示設定 -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="島田則幸の学習ノート。作品の詳細、Linux実習の記録、用語集・コマンド集・演習教材をまとめています。">
+    <meta name="description" content="島田則幸の学習ノート。個人VMでのLinuxサーバー構築・監視・復旧の実習記録と、初心者向けの用語集・コマンド集・演習教材をまとめています。">
     <title>学習ノート | 島田則幸のポートフォリオ</title>
     <link rel="canonical" href="https://ns7jp.github.io/learning-notes/">
 
@@ -25,18 +25,18 @@
     <meta property="og:image:height" content="716">
     <meta property="og:image:alt" content="青とオレンジの光の筋が中央に集まる、ポートフォリオのイメージ画像">
     <meta property="og:site_name" content="島田則幸のポートフォリオ">
-    <meta property="og:description" content="島田則幸の学習ノート。作品の詳細、Linux実習の記録、用語集・コマンド集・演習教材をまとめています。">
+    <meta property="og:description" content="島田則幸の学習ノート。個人VMでのLinuxサーバー構築・監視・復旧の実習記録と、初心者向けの用語集・コマンド集・演習教材をまとめています。">
     <meta property="og:locale" content="ja_JP">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="学習ノート | 島田則幸のポートフォリオ">
-    <meta name="twitter:description" content="島田則幸の学習ノート。作品の詳細、Linux実習の記録、用語集・コマンド集・演習教材をまとめています。">
+    <meta name="twitter:description" content="島田則幸の学習ノート。個人VMでのLinuxサーバー構築・監視・復旧の実習記録と、初心者向けの用語集・コマンド集・演習教材をまとめています。">
     <meta name="twitter:image" content="https://ns7jp.github.io/learning-notes/image/me.jpg">
     <meta name="twitter:image:alt" content="青とオレンジの光の筋が中央に集まる、ポートフォリオのイメージ画像">
 
     <!-- サイト共通スクリプト（vanilla JS）とスタイル類の読み込み -->
     <script src="js/main.js?v=20261022-1" defer></script>
     <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/style.css?v=20261206-1">
+    <link rel="stylesheet" href="css/style.css?v=20261207-1">
         <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
@@ -85,18 +85,17 @@
     <!-- ===== ヘッダー（共通） ===== -->
     <header>
         <p class="logo">
-            <a href="https://ns7jp.github.io/">
-                <span class="logo-main">島田則幸のポートフォリオ</span>
-                <span class="logo-sub">Noriyuki Shimada's Portfolio</span>
+            <a href="index.html">
+                <span class="logo-main">島田則幸の学習ノート</span>
+                <span class="logo-sub">Noriyuki Shimada's Learning Notes</span>
             </a>
         </p>
         <nav id="site-nav">
             <ul>
-                <li><a href="https://ns7jp.github.io/helpdesk.html"><i class="fa-solid fa-headset" aria-hidden="true"></i><span>ヘルプデスク</span></a></li>
-                <li><a href="https://ns7jp.github.io/helpdesk-tool.html"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i><span>受付ツール</span></a></li>
-                <li><a href="https://ns7jp.github.io/resume.html"><i class="fa-solid fa-file-lines" aria-hidden="true"></i><span>履歴書</span></a></li>
-                <li><a href="https://ns7jp.github.io/me.html"><i class="fa-solid fa-user" aria-hidden="true"></i><span>自己紹介</span></a></li>
-                <li><a href="https://ns7jp.github.io/contact.html"><i class="fa-solid fa-file-signature" aria-hidden="true"></i><span>連絡先</span></a></li>
+                <li class="active"><a href="index.html" aria-current="page"><i class="fa-solid fa-book-open" aria-hidden="true"></i><span>学習ノート</span></a></li>
+                <li><a href="index.html#records"><i class="fa-solid fa-server" aria-hidden="true"></i><span>実習の記録</span></a></li>
+                <li><a href="index.html#materials"><i class="fa-solid fa-book" aria-hidden="true"></i><span>用語集・教材</span></a></li>
+                <li><a href="https://ns7jp.github.io/"><i class="fa-solid fa-house" aria-hidden="true"></i><span>ポートフォリオ</span></a></li>
             </ul>
         </nav>
     </header>
@@ -116,42 +115,55 @@
     <div class="page-content">
         <div class="container">
             <section class="contact-intro">
-                <h2>学習の記録と教材</h2>
-                <p>ポートフォリオ本体とは分けて、学習中に作った記録や教材をまとめています。応募に関わる内容は<a href="https://ns7jp.github.io/helpdesk.html">ヘルプデスク一次対応の事例</a>と<a href="https://ns7jp.github.io/resume.html">履歴書</a>をご覧ください。</p>
+                <h2>Linuxサーバーの実習記録と、学ぶ過程で作った教材</h2>
+                <p>個人の仮想マシン（VM）でLinuxサーバーを構築し、監視・障害・復旧を練習した記録です。あわせて、未経験から学ぶ人にも使えるよう、用語集・コマンド集・演習を初心者向けに書いています。</p>
+                <p>応募に関わる内容（ヘルプデスクの対応事例・履歴書）は<a href="https://ns7jp.github.io/">ポートフォリオ本体</a>にまとめています。</p>
             </section>
-            <section class="notes-group" aria-labelledby="notes-group-1">
-                <h2 id="notes-group-1">作品と実習の詳細</h2>
+            <section class="notes-group" id="start" aria-labelledby="start-title">
+                <h2 id="start-title">はじめに見るなら</h2>
+                <p class="notes-lead">全体像をつかむための3ページです。</p>
                 <div class="summary-grid">
-                    <div class="summary-card"><h3><a href="works.html">作品一覧</a></h3><p>学習作品の一覧と、それぞれの目的・確認内容。</p></div>
-                    <div class="summary-card"><h3><a href="project-brief.html">Linuxサーバー構築の学習概要</a></h3><p>主作品Server Monitorの設計・構築・試験の概要。</p></div>
-                    <div class="summary-card"><h3><a href="infra-lab.html">Linuxサーバー設計・構築の学習</a></h3><p>構成図と構築内容の詳細。</p></div>
-                    <div class="summary-card"><h3><a href="evidence-demo.html">動作確認の記録</a></h3><p>画面・ログによる動作確認の記録。</p></div>
-                    <div class="summary-card"><h3><a href="demo.html">動作確認動画</a></h3><p>監視画面の動作確認動画。</p></div>
-                    <div class="summary-card"><h3><a href="linux-lab.html">Linuxサーバーの基本確認</a></h3><p>問題が起きたときの基本的な確認順序。</p></div>
-                    <div class="summary-card"><h3><a href="nginx-stop-drill.html">nginxを止めて戻す切り分け練習</a></h3><p>状態・応答・ログの3点で確かめる練習。</p></div>
-                    <div class="summary-card"><h3><a href="cloud-lab.html">AWSネットワークの学習用設計</a></h3><p>社内ネットワークとAWSの考え方の比較。</p></div>
+                    <div class="summary-card"><span class="summary-label">概要</span><h3><a href="project-brief.html">Linuxサーバー構築の学習概要</a></h3><p>設計・構築・試験・監視・復旧・引き渡しを1ページに整理。実施済みと未実施を分けています。</p></div>
+                    <div class="summary-card"><span class="summary-label">動画 2分15秒</span><h3><a href="demo.html">動作確認動画</a></h3><p>監視画面、サービスの起動結果、復旧記録を、保存した画面とログから再構成した動画です。</p></div>
+                    <div class="summary-card"><span class="summary-label">学習ルート</span><h3><a href="learning-path.html">サーバー構築学習ルート</a></h3><p>環境準備から、小さなWebサーバーの構築、応答の確認、記録までを順に進めるルートです。</p></div>
                 </div>
             </section>
-            <section class="notes-group" aria-labelledby="notes-group-2">
-                <h2 id="notes-group-2">スキルと仕事の進め方</h2>
+            <section class="notes-group" id="records" aria-labelledby="records-title">
+                <h2 id="records-title">実習の記録</h2>
+                <p class="notes-lead">個人VMで実際に操作し、画面やログで確かめた内容です。</p>
                 <div class="summary-grid">
-                    <div class="summary-card"><h3><a href="skills.html">スキルと確認範囲</a></h3><p>研修・個人実習ごとに確認した内容。</p></div>
-                    <div class="summary-card"><h3><a href="https://ns7jp.github.io/work-readiness.html">仕事の進め方</a></h3><p>受付・相談・報告で揃える情報。</p></div>
+                    <div class="summary-card"><span class="summary-label">構築</span><h3><a href="infra-lab.html">Linuxサーバー設計・構築の学習</a></h3><p>構成図と、設計から引き渡しまでの構築内容の詳細です。</p></div>
+                    <div class="summary-card"><span class="summary-label">証跡</span><h3><a href="evidence-demo.html">動作確認の記録</a></h3><p>実装済み・日付つきの実測・未実施を分けて、画面とログを掲載しています。</p></div>
+                    <div class="summary-card"><span class="summary-label">障害練習</span><h3><a href="nginx-stop-drill.html">nginxを止めて戻す切り分け練習</a></h3><p>状態・応答・ログの3点で確かめ、元に戻すまでを実際の記録で解説します。</p></div>
+                    <div class="summary-card"><span class="summary-label">切り分け</span><h3><a href="linux-lab.html">Linuxサーバーの基本確認</a></h3><p>問題が起きたときの確認順序と、情報を安全に集めるコマンド例です。</p></div>
+                    <div class="summary-card"><span class="summary-label">設計例</span><h3><a href="cloud-lab.html">AWSネットワークの学習用設計</a></h3><p>社内ネットワークとAWSの考え方を比べた設計例です（AWS実環境への適用は未実施）。</p></div>
+                    <div class="summary-card"><span class="summary-label">一覧</span><h3><a href="works.html">作品一覧</a></h3><p>模擬チケット、復旧実習、定型文管理アプリなど、学習作品の目的と確認内容です。</p></div>
+                    <div class="summary-card"><span class="summary-label">スキル</span><h3><a href="skills.html">スキルと確認範囲</a></h3><p>研修・個人実習ごとに、どこまで確認したかをまとめています。</p></div>
                 </div>
             </section>
-            <section class="notes-group" aria-labelledby="notes-group-3">
-                <h2 id="notes-group-3">用語集・コマンド集・演習</h2>
+            <section class="notes-group" id="materials" aria-labelledby="materials-title">
+                <h2 id="materials-title">用語集・コマンド集</h2>
+                <p class="notes-lead">初心者向けに、意味・書き方・確認方法・注意点をまとめています。</p>
                 <div class="summary-grid">
-                    <div class="summary-card"><h3><a href="learning-path.html">サーバー構築学習ルート</a></h3><p>環境準備から監視・復旧までの学習順。</p></div>
-                    <div class="summary-card"><h3><a href="cui-manual.html">CUIコマンド操作マニュアル</a></h3><p>文字での操作の基本。</p></div>
-                    <div class="summary-card"><h3><a href="linux-commands.html">Linuxコマンド集</a></h3><p>基本コマンドと使いどころ。</p></div>
-                    <div class="summary-card"><h3><a href="windows-commands.html">Windowsコマンド集</a></h3><p>CMD・PowerShellでの一次確認。</p></div>
-                    <div class="summary-card"><h3><a href="infra-keywords.html">インフラ基礎用語集</a></h3><p>サーバー・ネットワークの基礎用語。</p></div>
-                    <div class="summary-card"><h3><a href="ad-keywords.html">Active Directoryキーワード集</a></h3><p>ドメイン・OU・GPOなどの用語。</p></div>
-                    <div class="summary-card"><h3><a href="sql-keywords.html">SQL文・キーワード集</a></h3><p>SELECT・JOINなどの基本。</p></div>
-                    <div class="summary-card"><h3><a href="cli-exercise-pack.html">CLI操作演習パック</a></h3><p>受付から報告までのCLI演習。</p></div>
-                    <div class="summary-card"><h3><a href="excel-exercise-pack.html">Excel基礎演習パック</a></h3><p>業務を想定したExcel演習。</p></div>
+                    <div class="summary-card"><span class="summary-label">入門</span><h3><a href="cui-manual.html">CUIコマンド操作マニュアル</a></h3><p>パス、補完、履歴、パイプ、終了コードなど、文字での操作の基本です。</p></div>
+                    <div class="summary-card"><span class="summary-label">Linux</span><h3><a href="linux-commands.html">Linuxコマンド集</a></h3><p>基本コマンドを、実行例・確認方法・練習問題つきで解説します。</p></div>
+                    <div class="summary-card"><span class="summary-label">Windows</span><h3><a href="windows-commands.html">Windowsコマンド集</a></h3><p>Windows Serverの一次確認で使うCMDとPowerShellのコマンドです。</p></div>
+                    <div class="summary-card"><span class="summary-label">用語集</span><h3><a href="infra-keywords.html">インフラ基礎用語集</a></h3><p>IPアドレス、DNS、ポート、権限、監視、バックアップなどの基礎用語です。</p></div>
+                    <div class="summary-card"><span class="summary-label">用語集</span><h3><a href="ad-keywords.html">Active Directoryキーワード集</a></h3><p>ドメイン、OU、GPO、Kerberosなどを、覚え方と確認コマンドつきで解説します。</p></div>
+                    <div class="summary-card"><span class="summary-label">用語集</span><h3><a href="sql-keywords.html">SQL文・キーワード集</a></h3><p>SELECT、WHERE、JOIN、GROUP BYなどを、安全な例文と演習で解説します。</p></div>
                 </div>
+            </section>
+            <section class="notes-group" id="exercises" aria-labelledby="exercises-title">
+                <h2 id="exercises-title">演習</h2>
+                <p class="notes-lead">想定した依頼を、受付から確認・記録まで解く演習です。</p>
+                <div class="summary-grid">
+                    <div class="summary-card"><span class="summary-label">14件</span><h3><a href="cli-exercise-pack.html">CLI操作演習パック</a></h3><p>ファイル、プロセス、サービス、権限、ネットワーク、ディスクの想定案件と模範解答です。</p></div>
+                    <div class="summary-card"><span class="summary-label">14件</span><h3><a href="excel-exercise-pack.html">Excel基礎演習パック</a></h3><p>表の整形、関数、ピボットテーブル、印刷設定などの想定案件と数式例です。</p></div>
+                </div>
+            </section>
+            <section class="notes-group" aria-labelledby="repo-title">
+                <h2 id="repo-title">コードと手順書</h2>
+                <p class="notes-lead">監視（Prometheus・Grafana・Loki）、Ansible、Terraform、PowerShellのスクリプトと手順書は<a href="https://github.com/ns7jp/learning-notes" target="_blank" rel="noopener noreferrer">GitHubのリポジトリ</a>にあります。サーバー構築・監視ラボの本体は<a href="https://github.com/ns7jp/server" target="_blank" rel="noopener noreferrer">serverリポジトリ</a>です。</p>
             </section>
         </div>
     </div>
@@ -162,15 +174,14 @@
         <div class="footer-content">
             <div class="footer-logo">
                 <span class="logo-main">Noriyuki Shimada</span>
-                <span class="logo-sub">Portfolio</span>
+                <span class="logo-sub">Learning Notes</span>
             </div>
             <div class="footer-nav">
-                <a href="https://ns7jp.github.io/helpdesk.html">ヘルプデスク</a>
-                <a href="https://ns7jp.github.io/helpdesk-tool.html">受付ツール</a>
-                <a href="https://ns7jp.github.io/resume.html">履歴書</a>
-                <a href="https://ns7jp.github.io/me.html">自己紹介</a>
-                <a href="https://ns7jp.github.io/contact.html">連絡先</a>
                 <a href="index.html" aria-current="page">学習ノート</a>
+                <a href="index.html#records">実習の記録</a>
+                <a href="index.html#materials">用語集・教材</a>
+                <a href="https://ns7jp.github.io/">ポートフォリオ本体</a>
+                <a href="https://ns7jp.github.io/contact.html">連絡先</a>
             </div>
             <div class="footer-social">
                 <a href="https://github.com/ns7jp" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>

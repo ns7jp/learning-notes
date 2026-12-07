@@ -5776,3 +5776,6 @@ main :where(.memory-tip, .terms-note, .terms-warning, .terms-check, .dialect-not
 .notes-group .summary-card { min-height: 0; padding: 22px 24px; }
 .notes-group .summary-card h3 { font-size: 1.6rem; margin-bottom: 8px; }
 @media (max-width: 900px) { .notes-group .summary-grid { grid-template-columns: 1fr; } }
+.notes-group .notes-lead { font-size: 1.4rem; color: var(--text-medium); margin: -8px 0 18px; }
+.notes-group .summary-label { margin-bottom: 8px; }
+.notes-group { scroll-margin-top: 90px; }
