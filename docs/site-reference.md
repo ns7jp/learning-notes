@@ -1,6 +1,8 @@
 # サイト構成・教材・技術の詳細
 
-[サイトの概要](../README.md) / [公開サイト](https://ns7jp.github.io/)
+[学習ノートの概要](../README.md) / [学習ノート](https://ns7jp.github.io/learning-notes/) / [ポートフォリオ本体](https://ns7jp.github.io/)
+
+> **2026年12月の分割について**：この資料は、ポートフォリオ本体と学習ページが1つのサイトだった時期の構成を説明しています。現在、トップページ・自己紹介・履歴書・ヘルプデスク事例・連絡先は[ns7jp.github.io](https://github.com/ns7jp/ns7jp.github.io)に、それ以外の学習ページとコードはこのリポジトリにあります。
 
 旧READMEに掲載していた実施状況と、ページ・ファイルの役割、技術の説明をまとめています。
 日付付きの記録は、その環境・対象版で確認した範囲を示します。最新の本人操作・AI実行・CIの区分は[検証証跡台帳](https://github.com/ns7jp/server/blob/main/docs/evidence/README.md)を参照してください。
